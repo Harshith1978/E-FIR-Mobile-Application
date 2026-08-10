@@ -1,0 +1,1 @@
+{"expo":{"name":"Suraksha e-FIR","slug":"suraksha-efir","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light","plugins":[["expo-location",{"locationWhenInUsePermission":"Suraksha uses your location to accurately record where an incident occurred."}]],"android":{"package":"com.suraksha.efir"},"ios":{"bundleIdentifier":"com.suraksha.efir"}}}

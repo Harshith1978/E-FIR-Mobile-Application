@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suraksha — e-FIR citizen portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-label="Welcome">
+        <nav>
+          <a class="brand" href="#"><span class="crest">S</span><span>Suraksha</span></a>
+          <div class="nav-actions"><button class="language">EN <span>⌄</span></button><button class="help-link">Need help?</button></div>
+        </nav>
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> Citizen services, made simpler</span>
+          <h1>File an FIR with<br />clarity and confidence.</h1>
+          <p>Your report reaches the right team faster. Save your progress at any point and follow every update in one place.</p>
+          <div class="hero-buttons"><button class="primary start-report">Start a report <span>→</span></button><button class="text-button track-report">Track an existing report <span>↗</span></button></div>
+        </div>
+        <div class="support-card"><div class="support-icon">?</div><div><strong>Here when you need us</strong><span>Get step-by-step guidance in your language.</span></div><button aria-label="Open support">→</button></div>
+        <div class="hero-bottom"><span>Trusted by citizens across the state</span><div class="dots"><b></b><b></b><b></b></div></div>
+      </section>
+
+      <section class="panel" aria-live="polite">
+        <div class="panel-content" id="home-view">
+          <div class="mobile-grip"></div>
+          <p class="section-kicker">WELCOME TO E-FIR</p>
+          <h2>What would you like<br />to do today?</h2>
+          <div class="choice-list">
+            <button class="choice-card start-report"><span class="card-icon teal">⌁</span><span class="choice-text"><strong>File a new report</strong><small>Report an incident securely online</small></span><span class="arrow">→</span></button>
+            <button class="choice-card track-report"><span class="card-icon amber">◷</span><span class="choice-text"><strong>Track my report</strong><small>Check status and updates</small></span><span class="arrow">→</span></button>
+            <button class="choice-card"><span class="card-icon lilac">♧</span><span class="choice-text"><strong>Find local support</strong><small>Stations, helplines and resources</small></span><span class="arrow">→</span></button>
+          </div>
+          <div class="emergency"><span class="emergency-icon">!</span><span>In immediate danger?</span><a href="tel:112">Call 112</a></div>
+        </div>
+
+        <div class="panel-content hidden" id="form-view">
+          <button class="back" id="back-home">← <span>Back</span></button>
+          <div class="form-heading"><p class="section-kicker">NEW REPORT</p><h2>Tell us what happened.</h2><p>Share only what you know. You can review everything before submitting.</p></div>
+          <div class="progress"><span class="active"></span><span></span><span></span><span></span></div>
+          <form id="fir-form">
+            <label>Type of incident<select required><option value="" selected disabled>Select a category</option><option>Theft or lost property</option><option>Road incident</option><option>Harassment or safety concern</option><option>Other incident</option></select></label>
+            <label>When did this happen?<input type="text" placeholder="e.g. Today around 4:30 PM" required /></label>
+            <label>Where did it happen?<div class="location-row"><input type="text" placeholder="Add a location" required /><button type="button" class="locate" title="Use my location">⌖</button></div></label>
+            <label>Briefly describe what happened<textarea placeholder="A few details will help us direct your report..." required></textarea></label>
+            <div class="upload"><span class="upload-icon">＋</span><span><strong>Add photos or documents</strong><small>Optional · JPG, PNG or PDF up to 10 MB</small></span></div>
+            <button class="primary submit-report" type="submit">Continue to review <span>→</span></button>
+          </form>
+        </div>
+
+        <div class="panel-content hidden" id="success-view">
+          <div class="success-mark">✓</div>
+          <p class="section-kicker">REPORT SAVED</p>
+          <h2>You’ve taken the first step.</h2>
+          <p class="success-copy">Your report is ready for review. We’ve sent a secure confirmation to your mobile number.</p>
+          <div class="reference"><span>YOUR REFERENCE NUMBER</span><strong>EFIR-2026-0810-472</strong><button id="copy-ref">Copy</button></div>
+          <div class="next-steps"><strong>What happens next</strong><p><b>1</b> Your report is reviewed by the local station.</p><p><b>2</b> We’ll notify you as soon as there’s an update.</p></div>
+          <button class="primary" id="done">Done <span>→</span></button>
+        </div>
+
+        <div class="panel-content hidden" id="track-view">
+          <button class="back" id="back-track">← <span>Back</span></button>
+          <p class="section-kicker">TRACK A REPORT</p><h2>Stay informed, every step of the way.</h2>
+          <p class="form-intro">Enter your reference number to view the latest status.</p>
+          <form id="track-form"><label>Reference number<input id="reference-input" placeholder="e.g. EFIR-2026-0810-472" required /></label><button class="primary" type="submit">View status <span>→</span></button></form>
+          <div class="status-result hidden" id="status-result"><div><span class="status-dot"></span><small>CURRENT STATUS</small><strong>Received &amp; under review</strong></div><p>Your report was received on <b>10 Aug 2026, 4:42 PM</b>. A local officer has been assigned.</p></div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
